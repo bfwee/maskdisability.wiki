@@ -3,3 +3,7 @@ Australian states have implemented a range of restrictions as part of the covid 
 This brochure covers the relevant sections of the act and how they apply. It also includes QR codes to see the actual exemptions included in state chief health officer directions. It was designed to be shown to people who refuse access to premises or services to help educate them on the Australian law.
 
 Note that most states have similar laws to the commonwealth law with similar or even identical protections given to people with disabilities. For example, the [Victorian Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/020) has a similar definition of a disability as well as sections that make it unlawful to refuse access to premises or provide goods and services (sections 44 and 57).
+
+|Where|Act|Defn Disability|Access to Premises|Provide Goods & Services|Requests for Info|
+|---|---|---|---|---|---|
+|Australia|Australian Disability Discrimination Act 1992](https://www.legislation.gov.au/Details/C2018C00125)|Section 4|Section 23|Section 24|Section 30|
