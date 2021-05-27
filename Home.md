@@ -6,6 +6,7 @@ Note that most states have similar laws to the commonwealth law with similar or 
 
 |Where|Act|Defn Disability|Access to Premises|Provide Goods & Services|Requests for Info|
 |---|---|---|---|---|---|
-|Australia|[Australian Disability Discrimination Act 1992](https://www.legislation.gov.au/Details/C2018C00125)|Section 4|Section 23|Section 24|Section 30|
-|New South Wales|[Anti-Discrimination Act 1977](https://legislation.nsw.gov.au/view/html/inforce/current/act-1977-048)|Section 4|-|Section 49M|-|
-|Victoria|[Victorian Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/020)|Section 4|Section 57|Section 44|Section 107|
+|Australia|[Australian Disability Discrimination Act 1992](https://www.legislation.gov.au/Details/C2018C00125)|S 4|S 23|S 24|S 30|
+|New South Wales|[Anti-Discrimination Act 1977](https://legislation.nsw.gov.au/view/html/inforce/current/act-1977-048)|S 4|-|S 49M|-|
+|Queensland|[Anti-Discrimination Act 1991](https://www.legislation.qld.gov.au/view/html/inforce/current/act-1991-085)|-|-|S 46|S 124|
+|Victoria|[Victorian Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/020)|S 4|Section 57|S 44|S 107|
