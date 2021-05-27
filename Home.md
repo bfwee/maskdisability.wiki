@@ -12,7 +12,7 @@ Note that most states have similar laws to the commonwealth law with similar or 
 |Northern Territory|[Anti-Discrimination Act 1992](https://www.legislation.nt.gov.au/en/Legislation/ANTIDISCRIMINATION-ACT-1992)|S 4|S 41|S 41|S 26|
 |Queensland|[Anti-Discrimination Act 1991](https://www.legislation.qld.gov.au/view/html/inforce/current/act-1991-085)|S 4/ Schedule 1||S 46|S 124|
 |South Australia|[Equal Opportunity Act 1984](https://www.legislation.sa.gov.au/LZ/C/A/EQUAL%20OPPORTUNITY%20ACT%201984.aspx)|S 5||S 76||
-|Tasmania||||||
+|Tasmania|[Anti-Discrimination Act 1998](https://www.legislation.tas.gov.au/view/html/inforce/current/act-1998-046)|S 3|S 22|S 22||
 |Victoria|[Victorian Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/020)|S 4|Section 57|S 44|S 107|
 |Western Australia|[Equal Opportunity Act 1984](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a253.html)|S 4|S 66J|S 66K|S 66O|
 
